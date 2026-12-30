@@ -1,6 +1,6 @@
 # Customer Churn Detector Dashboard
 
-Mini Project Sesi 15 (Python Programming for AI - Batch 8) - Project 2 dari 5 opsi. Dashboard untuk memprediksi apakah pelanggan berpotensi churn (berhenti berlangganan), memakai model Decision Tree yang dilatih di Sesi 10.
+Mini Project Sesi 15 (Python Programming for AI) - Project 2 dari 5 opsi. Dashboard untuk memprediksi apakah pelanggan berpotensi churn (berhenti berlangganan), memakai model Decision Tree yang dilatih di Sesi 10.
 
 Cocok untuk peserta dengan latar belakang: bisnis, perbankan, telekomunikasi, keuangan.
 
@@ -72,4 +72,4 @@ Untuk keluar dari virtual environment kapan saja, jalankan `deactivate` (sama di
 
 ## Konteks
 
-Bagian dari Sesi 15 - Mini Project: Connecting the Dots, kurikulum Python Programming for AI Batch 8 (rubythalib.ai). Menggabungkan Sesi 6 (SQLite), Sesi 10 (Decision Tree), dan Sesi 14 (Streamlit deployment).
+Bagian dari Sesi 15 - Mini Project: Connecting the Dots, kurikulum Python Programming for AI (rubythalib.ai). Menggabungkan Sesi 6 (SQLite), Sesi 10 (Decision Tree), dan Sesi 14 (Streamlit deployment).
